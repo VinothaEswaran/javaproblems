@@ -1,0 +1,11 @@
+896.monotonic-->inc or dec of array elements.
+941.mountain array
+3.rotate array(right)
+561.Array partition-->sort the array,i+=2->0,2,4,..,sum the min value.
+1920.build the array with permutation-->shuffle of elements based upon index and the element->nums[nums[i]].
+6.array leaders
+7.merge sort
+8.valid palindrome in string
+9.String anagram
+88.merge two array-->1,2,3,0,0,0 3,5,6 num1[i+num2.length]=num2[i].
+66.plusone -->just decerment for loop and <9 return the digit + 1 if not set the digit[i]=0 then create new array and put 0th index to 1 and return.

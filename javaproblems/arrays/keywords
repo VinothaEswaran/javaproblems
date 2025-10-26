@@ -1,0 +1,9 @@
+1.for finding missingnumber for single use below formulas
+->expected sum as given n use n(n+1)/2
+->actual sum of array elements (sum of array elements)
+->missing number=expected sum - actualsum.
+2.map <Integer,Integer> a=new HashMap<>(); is used where integer as key actual number and another integer as valur-> the number of times occurs.
+->to call the map fn->a.put(a.getOrDefault(num,0)+1);
+->a.entrySet() is used to get key and values from the mapped one.
+3.loop ahead:j=i+1 to j<n -->removes duplicates by keeping last occurence.
+loop behind:j=0 to j<i --> removes duplicates by keeping first occurence.
